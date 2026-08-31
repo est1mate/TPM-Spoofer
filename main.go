@@ -207,13 +207,6 @@ func mkCrt(pub crypto.PublicKey, cn string, mkr string) ([]byte, error) {
 		cC = "US"
 		eO = "Microsoft Corporation"
 		eOU = "Microsoft Windows fTPM"
-	case "generic":
-		cCN = "Elliot TPM Root CA"
-		cO = "Elliot TPM Enterprise CA"
-		cOU = "Elliot Provisioning Authority"
-		cC = "US"
-		eO = "Elliot TPM Enterprise CA"
-		eOU = "Elliot TPM"
 	}
 
 	cPriv, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
